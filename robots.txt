@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nanbang-calc.vercel.app/sitemap.xml
